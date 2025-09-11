@@ -1,4 +1,4 @@
-const App = () => {
+const Eventcall = () => {
     const userName = () => {
     alert("Hello World");
 }
@@ -11,4 +11,4 @@ return (
 )
 }
 
-export default App
+export default Eventcall
