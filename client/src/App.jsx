@@ -5,6 +5,9 @@ import Control from './Components/Control'
 import Skills from './Components/Skills'
 import Ratio from './Components/Ratio'
 import Loops from './Components/Loops'
+import UseEffect from './Components/UseEffect'
+import InlineStyle from './Components/InlineStyle'
+import ExternalStyle from './Components/ExternalStyle'
 
 const App = () => {
 
@@ -58,7 +61,9 @@ const App = () => {
       <Skills/>
       <Ratio/>
       <Loops/>
-      
+      <UseEffect/>
+      <InlineStyle/>
+      <ExternalStyle />
       
     </div>
   )

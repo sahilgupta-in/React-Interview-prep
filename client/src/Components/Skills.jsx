@@ -15,13 +15,13 @@ function Skills () {
 
     return(
         <div>
-            <input type="checkbox" value="php" id="php" onChange={handleChange} />
+            <input type="checkbox" value="php" id="php" checked={skills.includes("php")} onChange={handleChange} />
             <label htmlFor="php">PHP</label>
-            <input type="checkbox" value="java" id="java" onChange={handleChange} />
+            <input type="checkbox" value="java" id="java" checked={skills.includes("java")} onChange={handleChange} />
             <label htmlFor="java">Java</label>
-            <input type="checkbox" value="javascript" id="javascript" onChange={handleChange} />
+            <input type="checkbox" value="javascript" id="javascript" checked={skills.includes("javascript")} onChange={handleChange} />
             <label htmlFor="javascript">Javascript</label>
-            <input type="checkbox" value="c++" id="cpp" onChange={handleChange} />
+            <input type="checkbox" value="c++" id="cpp" checked={skills.includes("c++")} onChange={handleChange} />
             <label htmlFor="cpp">C++</label>
         </div>
     )

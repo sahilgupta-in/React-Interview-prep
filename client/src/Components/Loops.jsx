@@ -49,46 +49,6 @@ function Loops() {
                         }
                     </tbody>
             </table>
-               
-
-
-
-
-
-
-
-            <h1>Dummy table</h1>
-            <h1>table data</h1>
-            <table border={1}>
-                <thead>
-                    <tr>
-                        <th>name</th>
-                        <th>age</th>
-                        <th>Email</th>
-                        <th>id</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Sahil</td>
-                        <td>24</td>
-                        <td>Sahil@gmail.com</td>
-                        <td>1221</td>
-                    </tr>
-                    <tr>
-                        <td>Pradeep</td>
-                        <td>26</td>
-                        <td>Pradeep@gmail.com</td>
-                        <td>1661</td>
-                    </tr>
-                     <tr>
-                        <td>Pradeep</td>
-                        <td>26</td>
-                        <td>Pradeep@gmail.com</td>
-                        <td>1661</td>
-                    </tr>
-                </tbody>
-            </table>
         </div>
     )
 

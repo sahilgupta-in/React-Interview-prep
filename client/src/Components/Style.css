@@ -1,0 +1,23 @@
+.heading {
+    color: black;
+    text-align: center;
+}
+.card {
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+    margin: 5px;
+}
+.img {
+    width: 200px
+    
+}
+.para {
+    text-align: center;
+    color: black;
+}
+.container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
